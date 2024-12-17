@@ -1,0 +1,1 @@
+acceptanceのチェックの際はTPC trackingの部分は落としている
